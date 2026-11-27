@@ -1,0 +1,40 @@
+{
+  "id": "021795484274850388e10ad0dcd28daa4414437ebb5a8575b5e49",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\n    \"verdict\": \"success\",\n    \"reason\": \"All material requirements are met: multiple valid Coursera courses (not Specializations) teaching Java programming basics are confirmed to exist on the correct search results page for the query 'Java programming basics'.\",\n    \"evidence\": [\n        \"Capture diagnostics confirm the loaded page matches the expected Coursera search URL for 'Java programming basics' and expected page title.\",\n        \"Complete page text (evidence e000006) explicitly lists multiple entries marked COURSE (not Specialization) that match the requirement: 'Java 编程入门, 由 IBM 提供, COURSE', 'Java 编程基础, 由 Board Infinity 提供, COURSE', 'Java Programming Essentials, 由 Edureka 提供, COURSE', 'Oracle Java Foundations, 由 Oracle 提供, COURSE', 'Introduction to Java and Programming Basics, 由 Packt 提供, COURSE', with an adjacent entry explicitly marked SPECIALIZATION for type distinction.\",\n        \"The final screenshot verifies the search results are visible, with the first result (IBM's Java 编程入门) confirmed to be a course, not a specialization.\"\n    ],\n    \"confidence\": 1.0\n}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "\nGot it, let's work through this step by step. First, the task is to find a Coursera course (not Specialization) that teaches Java programming basics.\nFirst, check the evidence: \n1. The browser page text (e000006, which is complete, source kind page_text, url is the correct search page) shows entries: \n- [6996] Java 编程入门, by IBM, COURSE, href /learn/java-for-programming-beginners\n- [6997] Java Programming Fundamentals is SPECIALIZATION, so that's excluded, good.\n- Also others like Java 编程基础 (Board Infinity, COURSE), etc.\nThen the screenshot: we can see the first result is IBM's Java 编程入门, labeled as 初级·课程 (which is course, not specialization, the second one is 专项课程 which is specialization, matches the text). Also the search query is correct: the URL is https://www.coursera.org/search?query=Java%20programming%20basics, which is confirmed by capture diagnostics (expected URL matches, title matches).\nWait, so all requirements are met: we have multiple courses (not specialization) that teach Java programming basics. Let's confirm: the course \"Java 编程入门\" (Java Programming for Beginners) from IBM is a COURSE, not specialization, it's about Java basics. Also \"Java 编程基础\" from Board Infinity is also a course, etc.\nSo verdict is success. Reason: The evidence confirms multiple Coursera courses (not Specializations) teaching Java programming basics are present on the correct search results page. Evidence includes the page text listing the courses marked COURSE and the screenshot showing the valid results, plus confirmation of being on the correct search URL.\nWait let's list the evidence properly:\n1. Capture diagnostics confirm the page is the correct Coursera search results page for \"Java programming basics\" (expected URL and title matched).\n2. Trusted page text (evidence e000006) lists multiple COURSE type (not Specialization) entries matching the requirement: \"Java 编程入门 (IBM, COURSE)\", \"Java 编程基础 (Board Infinity, COURSE)\", \"Java Programming Essentials (Edureka, COURSE)\", \"Oracle Java Foundations (Oracle, COURSE)\", \"Introduction to Java and Programming Basics (Packt, COURSE)\", with the adjacent \"Java Programming Fundamentals\" entry explicitly labeled SPECIALIZATION to distinguish.\n3. The final screenshot verifies these search results are visible, with the first entry being IBM's Java 编程入门 marked as a course (not a specialization, the second entry is marked as 专项课程 / Specialization for contrast).\nConfidence is 1.0, right? All evidence is there.\nWait wait, let's make sure. Is there any missing? No, the task just asks to look for such a course, we have multiple confirmed, both in text and screenshot.\nSo the JSON would be:\n{\n  \"verdict\": \"success\",\n  \"reason\": \"The evidence confirms there are multiple Coursera courses (not Specializations) that teach Java programming basics on the correct search results page for the query 'Java programming basics'.\",\n  \"evidence\": [\n    \"Capture diagnostics confirm the page loaded is the correct Coursera search results page for \\\"Java programming basics\\\", with matching expected URL and title.\",\n    \"Complete page text (evidence e000006) lists multiple entries explicitly labeled COURSE (not Specialization) matching the requirement: 'Java 编程入门, 由 IBM 提供, COURSE', 'Java 编程基础, 由 Board Infinity 提供, COURSE', 'Java Programming Essentials, 由 Edureka 提供, COURSE', 'Oracle Java Foundations, 由 Oracle 提供, COURSE', 'Introduction to Java and Programming Basics, 由 Packt 提供, COURSE', with an adjacent entry explicitly labeled SPECIALIZATION to distinguish the type.\",\n    \"The final screenshot displays the valid search results, confirming the first result is IBM's 'Java 编程入门' marked as a course, not a specialization.\"\n  ],\n  \"confidence\": 1.0\n}\nWait that's right. Let me check again. Yep, all requirements are satisfied. No gaps here."
+      }
+    }
+  ],
+  "created": 1795729150,
+  "model": "doubao-seed-2-0-pro-260215",
+  "object": "chat.completion",
+  "service_tier": "default",
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 1185,
+    "prompt_tokens": 5315,
+    "total_tokens": 6500,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 921,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}
